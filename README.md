@@ -4,6 +4,8 @@ PowerShell automation to obtain **temporary root SSH** on a Xiaomi BE6500 (RN02)
 
 The script opens a public-key-only Dropbear instance on LAN port `2222` and drops you directly into an interactive root SSH shell (or collects router diagnostics when `-Diagnostics` is passed).
 
+한국어: [README.ko.md](README.ko.md)
+
 > [!WARNING]
 > - **Use only on devices you own.** Unauthorized access to devices you do not own is illegal.
 > - This script uses a **Web API behavior flaw** (`set_global_enable` / `X-Cmd`). Xiaomi may patch it in a future firmware; it may stop working at any time.
