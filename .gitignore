@@ -1,0 +1,28 @@
+# Keys / credentials
+*.pem
+*.key
+*.pub
+id_rsa*
+id_ed25519*
+rn02_key*
+rn02_known_hosts*
+*_known_hosts
+authorized_keys
+
+# Local artifacts
+rn02-diag.txt
+rn02-run-*.log
+*-http-*.log
+*.log
+rn02-public/
+
+# OS / editors
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# PowerShell
+*.ps1.bak
+*.ps1.orig
